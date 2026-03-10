@@ -1,0 +1,7 @@
+Sample Inputs for Testing
+
+Favorite Food: Biryani
+Favorite Color: Blue
+
+Favorite Food: Pizza
+Favorite Color: Black
