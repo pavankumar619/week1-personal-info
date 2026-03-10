@@ -51,6 +51,10 @@ Hobbies : Reading, Traveling, Cooking
 Favorite Food : Biryani
 Favorite Color : Blue
 
+## Project Documentation
+Detailed documentation for this project can be found here:
+https://docs.google.com/document/d/1pTB1UqQFVkc4AH8SgrntsiC7vs_w5vxJnXJ2jlbkFyY/edit?usp=sharing
+
 ## Author
 
 Pavan Kumar  
